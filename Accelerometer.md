@@ -50,6 +50,7 @@ These readings will determine the Ready or Resting state orientation
 - _Imagine your golf club is either being used, or has been put back in the golf bag._
 
 ##### Images: (1)Attach the device to a stick (2)Ready orientation (3)Device orientation (4)Resting orientation
+![](https://github.com/jeffreysorgen/golf-club-sensors/blob/main/images/Sm-attaching%20to%20a%20stick.png)
 ![](Sm-attaching to a stick.png)
 ![](/images/Sm-attaching to a stick.png)
 (1)<img src="/images/Sm-attaching to a stick.png" width="20%">
