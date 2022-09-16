@@ -53,7 +53,7 @@ These readings will determine the Ready or Resting state orientation
 ![](https://github.com/jeffreysorgen/golf-club-sensors/blob/main/images/Sm-attaching%20to%20a%20stick.png)
 ![](Sm-attaching to a stick.png)
 ![](/images/Sm-attaching to a stick.png)
-(1)<img src="/images/Sm-attaching to a stick.png" width="20%">
+(1)<img src="https://github.com/jeffreysorgen/golf-club-sensors/blob/main/images/Sm-attaching%20to%20a%20stick.png" width="20%">
 (2)<img src="/images/Sm-start orientation.png" width="20%">
 (3)<img src="/images/Sm-device orientation.png" width="20%">
 (4)<img src="/images/Sm-rest orientation.png" width="20%">
